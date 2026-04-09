@@ -1,0 +1,6 @@
+#!/bin/bash
+
+config-pin P9_12 gpio
+config-pin P8_16 gpio
+
+g++ myGpio.cpp myGpioApp.cpp -o myGpioApp
